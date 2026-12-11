@@ -5,11 +5,11 @@ DIND_RUNNER_NAME ?= ${DOCKER_USER}/actions-runner-dind
 DIND_ROOTLESS_RUNNER_NAME ?= ${DOCKER_USER}/actions-runner-dind-rootless
 OS_IMAGE ?= ubuntu-24.04
 TARGETPLATFORM ?= $(shell arch)
-IMAGE_TAG_SUFFIX ?= -0.0.13
+IMAGE_TAG_SUFFIX ?= -0.0.14
 
-RUNNER_VERSION ?= 2.338.2
+RUNNER_VERSION ?= 2.339.0
 RUNNER_CONTAINER_HOOKS_VERSION ?= 0.8.1
-DOCKER_VERSION ?= 29.10.0
+DOCKER_VERSION ?= 29.10.2
 
 # default list of platforms for which multiarch image is built
 ifeq (${PLATFORMS}, )
